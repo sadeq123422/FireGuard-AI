@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environments
+venv/
+venv311/
+.venv/
+
+# Environment variables
+.env
+
+# Temporary files
+.ipynb_checkpoints/
+runs/
+.DS_Store
+
+# Video outputs
+fireguard_output_*.mp4
+
+# Detection history
+detection_history.json
+
+# Backup files
+app_backup.py
+app_video_backup.py
+
+# Empty or temporary folders
+flagged/
+
+# Keep the trained model in GitHub
+!models/
+!models/best.pt
+
