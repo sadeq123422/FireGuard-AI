@@ -73,7 +73,7 @@ Video inference can be computationally intensive. Processing speed depends on vi
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_GITHUB_USERNAME/FireGuard-AI.git
+   git clone https://github.com/sadeq123422/FireGuard-AI.git
    cd FireGuard-AI
    ```
 
